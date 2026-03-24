@@ -1,0 +1,244 @@
+[
+  {
+    "id": "alex-rivera",
+    "name": "Dr. Alex Rivera",
+    "department": "Computer Science",
+    "college": "College of Arts and Sciences",
+    "fieldOfStudy": "Computer Science",
+    "researchCategories": [
+      "Engineering",
+      "Communication"
+    ],
+    "researchInterests": [
+      "machine learning",
+      "human-centered AI",
+      "educational technology"
+    ],
+    "email": "arivera@fsu.edu",
+    "website": "https://www.fsu.edu",
+    "acceptingUndergraduates": true
+  },
+  {
+    "id": "maya-thompson",
+    "name": "Dr. Maya Thompson",
+    "department": "Biological Science",
+    "college": "College of Arts and Sciences",
+    "fieldOfStudy": "Biology",
+    "researchCategories": [
+      "Biology"
+    ],
+    "researchInterests": [
+      "plant ecology",
+      "climate resilience",
+      "biodiversity"
+    ],
+    "email": "mthompson@fsu.edu",
+    "website": "https://www.fsu.edu",
+    "acceptingUndergraduates": true
+  },
+  {
+    "id": "daniel-cho",
+    "name": "Dr. Daniel Cho",
+    "department": "Chemistry and Biochemistry",
+    "college": "College of Arts and Sciences",
+    "fieldOfStudy": "Chemistry",
+    "researchCategories": [
+      "Chemistry",
+      "Medicine"
+    ],
+    "researchInterests": [
+      "organic synthesis",
+      "medicinal chemistry",
+      "drug discovery"
+    ],
+    "email": "dcho@fsu.edu",
+    "website": "https://www.fsu.edu",
+    "acceptingUndergraduates": false
+  },
+  {
+    "id": "nina-patel",
+    "name": "Dr. Nina Patel",
+    "department": "Physics",
+    "college": "College of Arts and Sciences",
+    "fieldOfStudy": "Physics",
+    "researchCategories": [
+      "Engineering"
+    ],
+    "researchInterests": [
+      "astrophysics",
+      "galaxy formation",
+      "data modeling"
+    ],
+    "email": "npatel@fsu.edu",
+    "website": "https://www.fsu.edu",
+    "acceptingUndergraduates": true
+  },
+  {
+    "id": "samuel-brooks",
+    "name": "Dr. Samuel Brooks",
+    "department": "Psychology",
+    "college": "College of Arts and Sciences",
+    "fieldOfStudy": "Psychology",
+    "researchCategories": [
+      "Psychology",
+      "Neuroscience"
+    ],
+    "researchInterests": [
+      "cognitive neuroscience",
+      "memory",
+      "attention"
+    ],
+    "email": "sbrooks@fsu.edu",
+    "website": "https://www.fsu.edu",
+    "acceptingUndergraduates": true
+  },
+  {
+    "id": "leila-haddad",
+    "name": "Dr. Leila Haddad",
+    "department": "Civil and Environmental Engineering",
+    "college": "FAMU-FSU College of Engineering",
+    "fieldOfStudy": "Engineering",
+    "researchCategories": [
+      "Engineering",
+      "Biology"
+    ],
+    "researchInterests": [
+      "sustainable infrastructure",
+      "water systems",
+      "urban resilience"
+    ],
+    "email": "lhaddad@fsu.edu",
+    "website": "https://www.fsu.edu",
+    "acceptingUndergraduates": true
+  },
+  {
+    "id": "jordan-kim",
+    "name": "Dr. Jordan Kim",
+    "department": "Mechanical Engineering",
+    "college": "FAMU-FSU College of Engineering",
+    "fieldOfStudy": "Engineering",
+    "researchCategories": [
+      "Engineering",
+      "Medicine"
+    ],
+    "researchInterests": [
+      "robotics",
+      "autonomous systems",
+      "biomechanics"
+    ],
+    "email": "jkim@fsu.edu",
+    "website": "https://www.fsu.edu",
+    "acceptingUndergraduates": false
+  },
+  {
+    "id": "olivia-bennett",
+    "name": "Dr. Olivia Bennett",
+    "department": "Nursing",
+    "college": "College of Nursing",
+    "fieldOfStudy": "Nursing",
+    "researchCategories": [
+      "Medicine",
+      "Communication"
+    ],
+    "researchInterests": [
+      "community health",
+      "health equity",
+      "preventive care"
+    ],
+    "email": "obennett@fsu.edu",
+    "website": "https://www.fsu.edu",
+    "acceptingUndergraduates": true
+  },
+  {
+    "id": "marcus-hill",
+    "name": "Dr. Marcus Hill",
+    "department": "Public Health",
+    "college": "College of Health and Human Sciences",
+    "fieldOfStudy": "Public Health",
+    "researchCategories": [
+      "Medicine",
+      "Communication"
+    ],
+    "researchInterests": [
+      "epidemiology",
+      "health policy",
+      "population health"
+    ],
+    "email": "mhill@fsu.edu",
+    "website": "https://www.fsu.edu",
+    "acceptingUndergraduates": true
+  },
+  {
+    "id": "isabella-morales",
+    "name": "Dr. Isabella Morales",
+    "department": "Political Science",
+    "college": "College of Social Sciences and Public Policy",
+    "fieldOfStudy": "Political Science",
+    "researchCategories": [
+      "Communication"
+    ],
+    "researchInterests": [
+      "public policy",
+      "civic engagement",
+      "comparative politics"
+    ],
+    "email": "imorales@fsu.edu",
+    "website": "https://www.fsu.edu",
+    "acceptingUndergraduates": true
+  },
+  {
+    "id": "ethan-walker",
+    "name": "Dr. Ethan Walker",
+    "department": "Economics",
+    "college": "College of Social Sciences and Public Policy",
+    "fieldOfStudy": "Economics",
+    "researchCategories": [
+      "Communication"
+    ],
+    "researchInterests": [
+      "labor economics",
+      "data analytics",
+      "inequality"
+    ],
+    "email": "ewalker@fsu.edu",
+    "website": "https://www.fsu.edu",
+    "acceptingUndergraduates": false
+  },
+  {
+    "id": "grace-lee",
+    "name": "Dr. Grace Lee",
+    "department": "Art Education",
+    "college": "College of Fine Arts",
+    "fieldOfStudy": "Arts and Humanities",
+    "researchCategories": [
+      "Communication",
+      "Psychology"
+    ],
+    "researchInterests": [
+      "creative learning",
+      "visual culture",
+      "community arts"
+    ],
+    "email": "glee@fsu.edu",
+    "website": "https://www.fsu.edu",
+    "acceptingUndergraduates": true
+  },
+  {
+    "id": "hannah-price",
+    "name": "Dr. Hannah Price",
+    "department": "English",
+    "college": "College of Arts and Sciences",
+    "fieldOfStudy": "Arts and Humanities",
+    "researchCategories": [
+      "Communication"
+    ],
+    "researchInterests": [
+      "digital humanities",
+      "American literature",
+      "archival research"
+    ],
+    "email": "hprice@fsu.edu",
+    "website": "https://www.fsu.edu",
+    "acceptingUndergraduates": true
+  }
+]

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FSU Research Mentor Finder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <nav class="topbar">
+        <div class="brand-mark">FSU</div>
+        <button id="favoritesToggle" class="favorites-toggle" type="button" aria-pressed="false">
+          View Favorites
+        </button>
+      </nav>
+
+      <div class="hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow">Florida State University</p>
+          <h1>FSU Research Mentor Finder</h1>
+          <p class="hero-text">
+            Search faculty mentors by name, department, college, or research interests to find undergraduate research connections that match your goals.
+          </p>
+          <div class="hero-stats" aria-label="Quick highlights">
+            <div class="stat-card">
+              <strong id="mentorCount">0</strong>
+              <span>Mentors Listed</span>
+            </div>
+            <div class="stat-card">
+              <strong id="collegeCount">0</strong>
+              <span>Colleges Represented</span>
+            </div>
+            <div class="stat-card">
+              <strong id="undergradCount">0</strong>
+              <span>Open to Undergrads</span>
+            </div>
+          </div>
+        </div>
+
+        <section class="tips-panel" aria-labelledby="tips-heading">
+          <h2 id="tips-heading">How to Find a Mentor</h2>
+          <ul class="tips-list">
+            <li>Start with research interests you genuinely enjoy, not only course titles.</li>
+            <li>Read a mentor’s lab page before emailing so your message feels specific.</li>
+            <li>Reach out to a few faculty members and keep your email short and professional.</li>
+            <li>Ask about learning opportunities even if no formal opening is listed.</li>
+          </ul>
+        </section>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="controls-panel" aria-labelledby="search-heading">
+        <div class="section-heading">
+          <p class="eyebrow">Search Database</p>
+          <h2 id="search-heading">Find mentors by fit</h2>
+        </div>
+
+        <div class="controls-grid">
+          <label class="control">
+            <span>Keyword Search</span>
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Search name, department, or research interests"
+            >
+          </label>
+
+          <label class="control">
+            <span>College / Department</span>
+            <select id="departmentFilter">
+              <option value="all">All colleges and departments</option>
+            </select>
+          </label>
+
+          <label class="control">
+            <span>Field of Study</span>
+            <select id="fieldFilter">
+              <option value="all">All fields of study</option>
+            </select>
+          </label>
+
+          <label class="checkbox-control" for="undergradFilter">
+            <input id="undergradFilter" type="checkbox">
+            <span>Only show mentors accepting undergraduates</span>
+          </label>
+        </div>
+
+        <div class="results-toolbar">
+          <p id="resultsSummary" class="results-summary">Loading mentors...</p>
+          <button id="clearFilters" class="secondary-button" type="button">Clear Filters</button>
+        </div>
+
+        <p class="disclaimer-note">
+          Mentor availability can change. Always verify current openings and contact details on the mentor's official department or lab page before reaching out.
+        </p>
+      </section>
+
+      <section class="results-section" aria-labelledby="results-heading">
+        <div class="section-heading">
+          <p class="eyebrow">Mentor Results</p>
+          <h2 id="results-heading">Available faculty mentors</h2>
+        </div>
+
+        <div id="activeFilters" class="active-filters" aria-live="polite"></div>
+        <div id="mentorGrid" class="mentor-grid" aria-live="polite"></div>
+        <div id="emptyState" class="empty-state" hidden>
+          <h3>No mentors match those filters yet.</h3>
+          <p>Try broadening your search or clearing one of the filters above.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <template id="mentorCardTemplate">
+    <article class="mentor-card">
+      <div class="card-top">
+        <div>
+          <p class="mentor-college"></p>
+          <h3 class="mentor-name"></h3>
+          <p class="mentor-department"></p>
+        </div>
+        <span class="mentor-status"></span>
+      </div>
+
+      <div class="field-pill"></div>
+
+      <section class="card-section">
+        <h4>Research Interests</h4>
+        <p class="mentor-interests"></p>
+        <div class="mentor-badges" aria-label="Research categories"></div>
+      </section>
+
+      <section class="card-section">
+        <h4>Contact</h4>
+        <p class="mentor-email"></p>
+        <a class="mentor-website" target="_blank" rel="noopener noreferrer">Visit Lab or Faculty Page</a>
+      </section>
+
+      <div class="card-actions">
+        <button class="favorite-button" type="button"></button>
+        <button class="copy-button" type="button">Copy Email</button>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
